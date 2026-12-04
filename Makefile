@@ -1,4 +1,4 @@
-.PHONY: run test test-integration lint generate
+.PHONY: run build
 
 run:
 	go run ./cmd/api
