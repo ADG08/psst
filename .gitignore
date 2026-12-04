@@ -1,3 +1,6 @@
 .env
 
 bin/
+
+*.out
+.DS_Store
